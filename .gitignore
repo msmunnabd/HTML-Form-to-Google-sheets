@@ -1,0 +1,12 @@
+# Environment Variables
+.env
+.env.local
+
+# System files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Temporary & Log files
+*.log
+*.tmp
